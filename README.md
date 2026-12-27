@@ -1,6 +1,8 @@
 # amp#
 A music player for common audio formats with a simple and intuitive GUI.
 
+⚠️ This repository has been archived in favor to new implementation of amp# [amp-sharp](https://github.com/VPKSoft/amp-sharp) ⚠️
+
 [![Linux, Windows and macOS .NET Core](https://github.com/VPKSoft/amp-multi/actions/workflows/linux_windows_and_macos_dotnet.yml/badge.svg)](https://github.com/VPKSoft/amp-multi/actions/workflows/linux_windows_and_macos_dotnet.yml) [![Qodana](https://github.com/VPKSoft/amp-multi/actions/workflows/qodana.yml/badge.svg)](https://github.com/VPKSoft/amp-multi/actions/workflows/qodana.yml)
 
 ## Screenshots
